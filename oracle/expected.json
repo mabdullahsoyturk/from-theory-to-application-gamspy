@@ -1,0 +1,483 @@
+{
+ "models/assignment_and_scheduling/assignment_problem.py": {
+  "source": "Book/pdf, Example 9.1 and matrix (9.11)",
+  "kind": "published",
+  "expected": {
+   "objective": 9,
+   "example_9_1": 9,
+   "matrix_9_11": 13
+  }
+ },
+ "models/assignment_and_scheduling/facility_location.py": {
+  "source": "Codes/Assignment and scheduling problems/facility location/main.ipynb",
+  "kind": "executed",
+  "note": "The notebook appends to objective_p without defining it; an empty list is passed in. Saved output: 147296.7.",
+  "expected": {
+   "cost_500": 282375.1007788005,
+   "open_500": [
+    2,
+    3,
+    6,
+    8,
+    10
+   ],
+   "cost_200_rounded": 147296.7
+  }
+ },
+ "models/assignment_and_scheduling/group_assignment.py": {
+  "source": "Book/pdf, matrices (9.21) and (9.22)",
+  "kind": "derived",
+  "note": "Enumeration. The book prints an optimum of 5 for (9.22), with students 1 and 2 on project 1 and student 3 on project 2. Student 1 on project 2, student 2 on project 1 and student 3 on project 2 costs 4.",
+  "expected": {
+   "objective": 15,
+   "groups": 15,
+   "uneven": 4
+  }
+ },
+ "models/assignment_and_scheduling/p_median.py": {
+  "source": "Codes/Assignment and scheduling problems/p-median/main.ipynb",
+  "kind": "executed",
+  "note": "The notebook rounds the values of p = 1 to 10 to one decimal.",
+  "expected": {
+   "objective": 319.7355208719956,
+   "distances_rounded": [
+    786.3,
+    620.4,
+    490.7,
+    430.2,
+    389.4,
+    348.7,
+    336.1,
+    326.5,
+    319.8,
+    319.7
+   ]
+  }
+ },
+ "models/assignment_and_scheduling/parallel_machine_scheduling.py": {
+  "source": "Codes/Assignment and scheduling problems/Parallel Machine Scheduling Problem (PMSP)/main.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 9.0
+  }
+ },
+ "models/assignment_and_scheduling/teaching_assistants.py": {
+  "source": "Codes/Assignment and scheduling problems/Example_3Projects_6TAs/main.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 16.0
+  }
+ },
+ "models/branch_and_bound/pizza_toppings.py": {
+  "source": "Codes/Branch & Bound (BB)/main.ipynb",
+  "kind": "executed",
+  "note": "one_meat is the extension proposed in Chapter 7 without a solution; its reference is an enumeration.",
+  "expected": {
+   "objective": 29.7,
+   "root": 29.9,
+   "node_1": 29.85,
+   "node_2": 29.7,
+   "node_3": 29.799999999999997,
+   "node_4": 29.5,
+   "node_5": 29.65,
+   "node_6": 28.200000000000003,
+   "one_meat": 26.4
+  }
+ },
+ "models/branch_and_bound/truck_fleet.py": {
+  "source": "Book/pdf, Section 7.3",
+  "kind": "published",
+  "note": "The book prints the node values rounded: 35.14, 34, 34.33, 32.71 and an infeasible node.",
+  "expected": {
+   "objective": 34,
+   "trucks": [
+    2,
+    6
+   ],
+   "root": 35.142857142857146,
+   "nodes": [
+    35.142857142857146,
+    34,
+    34.333333333333336,
+    32.714285714285715,
+    null
+   ]
+  }
+ },
+ "models/branch_and_cut/gomory_cuts.py": {
+  "source": "Book/pdf, Section 8.2.1",
+  "kind": "published",
+  "expected": {
+   "objective": 40,
+   "point": [
+    5,
+    0
+   ],
+   "relaxation": 41.25,
+   "first_cut": [
+    [
+     3,
+     2
+    ],
+    15
+   ]
+  }
+ },
+ "models/branch_and_cut/small_integer_programs.py": {
+  "source": "Book/pdf, Sections 8.1 and 8.2",
+  "kind": "derived",
+  "note": "SciPy for the relaxations, enumeration for the integer programs.",
+  "expected": {
+   "extra_corner": {
+    "relaxation": 3.0,
+    "integer": 3
+   },
+   "fractional_bounds": {
+    "relaxation": 6.0,
+    "integer": 5
+   },
+   "triangle": {
+    "relaxation": 1.5,
+    "integer": 1
+   }
+  }
+ },
+ "models/miscellaneous/knight_shortest_path.py": {
+  "source": "Miscellaneous/Shortest Path with PuLP/SP.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 22.0
+  }
+ },
+ "models/miscellaneous/path_planning.py": {
+  "source": "Miscellaneous/Path Planning/path_planning.py",
+  "kind": "executed",
+  "note": "The model exceeds the size limit of the free Gurobi license and is hard to solve as written. It was exported, extended by the redundant equations 'a robot is where its last move ended' and solved with HiGHS.",
+  "expected": {
+   "objective": 143.33333333333334
+  }
+ },
+ "models/modeling_techniques/aircraft_production.py": {
+  "source": "Book/pdf, Example 4.7",
+  "kind": "derived",
+  "note": "Enumeration; the book prints no solution.",
+  "expected": {
+   "objective": 21000
+  }
+ },
+ "models/modeling_techniques/books_for_a_trip.py": {
+  "source": "Book/pdf, Examples 4.2 and 4.3",
+  "kind": "derived",
+  "note": "Enumeration; the book prints no solution.",
+  "expected": {
+   "objective": 14.5,
+   "two_bags": 19.1
+  }
+ },
+ "models/modeling_techniques/feasible_regions.py": {
+  "source": "Book/pdf, Examples 4.5 and 4.6",
+  "kind": "published",
+  "note": "Example 4.5 prints both solutions. Example 4.6 has none; one_of_three is the minimum over the three corners.",
+  "expected": {
+   "objective": 6,
+   "point": [
+    2,
+    4
+   ],
+   "objective_1_4": 13,
+   "point_1_4": [
+    5,
+    2
+   ],
+   "one_of_three": 5
+  }
+ },
+ "models/modeling_techniques/fertilizer_production.py": {
+  "source": "Book/pdf, Example 4.1",
+  "kind": "derived",
+  "note": "SciPy. The book formulates the model without a solution. Its data list gives 2 tons of raw material 2 per ton of fertilizer 1, the formulation 1; the formulation is used.",
+  "expected": {
+   "objective": 32500.0,
+   "production": {
+    "F1": 500.0,
+    "F2": 500.0
+   }
+  }
+ },
+ "models/network_problems/airport_itineraries.py": {
+  "source": "Book/pdf, Example 11.4, Figure 11.11",
+  "kind": "published",
+  "note": "The book prints the itineraries; the totals are the sums of the printed times and fares. The flight ORD-BOS is in the figure but missing in matrices (11.9) and (11.10); it does not change the solution.",
+  "expected": {
+   "objective": 14.0,
+   "fastest": [
+    "VCE",
+    "MXP",
+    "BOS",
+    "LAX"
+   ],
+   "fare": 1120,
+   "cheapest": [
+    "VCE",
+    "AMS",
+    "JFK",
+    "LAX"
+   ]
+  }
+ },
+ "models/network_problems/graph_coloring.py": {
+  "source": "Codes/Network problems/Graph Coloring/main.py",
+  "kind": "executed",
+  "note": "The model is built by the script; the loop that adds consecutive_colors is repeated in the reference script because the plotting code after it needs a map package.",
+  "expected": {
+   "objective": 4.0,
+   "edges": 109
+  }
+ },
+ "models/network_problems/maximum_flow.py": {
+  "source": "Codes/Network problems/Maximum Flow and Minimum Cost Flow (MCF) Problems/main.ipynb",
+  "kind": "executed",
+  "note": "The path formulation is described in Section 12.3 of the book, with the same optimum of 7.",
+  "expected": {
+   "objective": 7.0,
+   "path_formulation": 7.0
+  }
+ },
+ "models/network_problems/minimum_cost_flow.py": {
+  "source": "Codes/Network problems/Maximum Flow and Minimum Cost Flow (MCF) Problems/main.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 36.0
+  }
+ },
+ "models/network_problems/minimum_spanning_tree.py": {
+  "source": "Codes/Network problems/Minimum Spanning Tree (MST) Problem/main.ipynb",
+  "kind": "executed",
+  "note": "The variant with constraints added on demand is described in the book and has the same optimum.",
+  "expected": {
+   "objective": 1942.0,
+   "generated_constraints": 1942.0
+  }
+ },
+ "models/network_problems/shortest_path.py": {
+  "source": "Codes/Network problems/Shortest Path (SP) Problem/main.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 1332.0
+  }
+ },
+ "models/network_problems/transportation_activation_costs.py": {
+  "source": "Codes/Network problems/Transportation Problem (TP)/TP variant with activation costs/main.ipynb",
+  "kind": "executed",
+  "note": "numpy seed 0 (the notebook sets none). The notebook multiplies the activation cost by the flow and leaves the binary variables out of the objective. fixed_charge pays it once per route; its reference enumerates the active routes with SciPy.",
+  "expected": {
+   "objective": 3472.579529251118,
+   "fixed_charge": 1897.3550997659943
+  }
+ },
+ "models/network_problems/transportation_problem.py": {
+  "source": "Codes/Network problems/Transportation Problem (TP)/main.ipynb",
+  "kind": "executed",
+  "note": "balanced is the solution of Table 12.2 printed in the book.",
+  "expected": {
+   "objective": 1670.0,
+   "balanced": 1670
+  }
+ },
+ "models/network_problems/transportation_table.py": {
+  "source": "Book/pdf, Table 12.1",
+  "kind": "derived",
+  "note": "SciPy. The table of the book only shows a feasible solution.",
+  "expected": {
+   "objective": 755.0
+  }
+ },
+ "models/network_problems/water_network.py": {
+  "source": "Codes/Network problems/Maximum Flow and Minimum Cost Flow (MCF) Problems/Multiple Source Multiple Sink MCF/main.ipynb",
+  "kind": "executed",
+  "note": "Equation (12.48) of the book prints a capacity of 5 for pipe (4,5); figure, notebook and solution use 8.",
+  "expected": {
+   "objective": 231.0
+  }
+ },
+ "models/packing/bin_packing_2d.py": {
+  "source": "Codes/Packing problems/2D Horizontal Bin Packing Problem (BPP)/main.ipynb",
+  "kind": "executed",
+  "expected": {
+   "objective": 18.0
+  }
+ },
+ "models/packing/cutting_stock.py": {
+  "source": "Codes/Packing problems/Cutting Stock Problem/cutting_stock_example.py",
+  "kind": "executed",
+  "expected": {
+   "objective": 13.0,
+   "relaxation": 12.5
+  }
+ },
+ "models/packing/knapsack.py": {
+  "source": "Book/pdf, Example 10.1",
+  "kind": "published",
+  "expected": {
+   "objective": 63,
+   "defeated": [
+    3,
+    6,
+    7,
+    8
+   ],
+   "bounded": 63
+  }
+ },
+ "models/routing/traveling_salesman.py": {
+  "source": "Book/pdf, Example 13.1",
+  "kind": "published",
+  "note": "The tour can be driven in both directions.",
+  "expected": {
+   "objective": 138
+  }
+ },
+ "models/routing/vehicle_routing.py": {
+  "source": "Book/pdf, Example 13.2",
+  "kind": "published",
+  "expected": {
+   "objective": 150
+  }
+ },
+ "models/serious_games/hills_and_brambles.py": {
+  "source": "Serious games/Knapsack Problem (KP)/Knapsack Problem.pdf",
+  "kind": "derived",
+  "note": "Enumeration. The night table of the second day has no entry for 31-50; Goo of Despair and Frostian is used.",
+  "expected": {
+   "objective": 169.45,
+   "day_1": 81.0,
+   "day_2": 88.45
+  }
+ },
+ "models/serious_games/monster_knapsack.py": {
+  "source": "Serious games/Knapsack Problem (KP)/Knapsack Problem.pdf",
+  "kind": "derived",
+  "note": "Enumeration and dynamic programming. The cards say that level 1 yields at least 60 coins.",
+  "expected": {
+   "objective": 66,
+   "level_2": 127.0,
+   "level_3": 366.0
+  }
+ },
+ "models/serious_games/quest_scheduling.py": {
+  "source": "Serious games/Parallel Machine Scheduling Problem (PMSP)/Code/main.py",
+  "kind": "executed",
+  "note": "The code gives the helmet 2 days of forging, the booklet 3. The booklet data was checked by enumerating the sequences of all craftspeople.",
+  "expected": {
+   "objective": 12.0,
+   "booklet": 12
+  }
+ },
+ "models/simplex_method/special_cases.py": {
+  "source": "Book/pdf, Section 6.1 and Examples 6.2 to 6.7",
+  "kind": "published",
+  "note": "Example 6.2 prints Z = 4 at the point (0, 4), where the objective x1 + 2 x2 is 8. Example 6.6 prints 48 in the text and 46 in the final tableau; at (8, 6) the objective is 46.",
+  "expected": {
+   "minimization": {
+    "status": "optimal",
+    "objective": 8
+   },
+   "infeasible": {
+    "status": "infeasible"
+   },
+   "equality": {
+    "status": "optimal",
+    "objective": 38,
+    "point": [
+     4,
+     6
+    ]
+   },
+   "at_least": {
+    "status": "optimal",
+    "objective": 46,
+    "point": [
+     8,
+     6
+    ]
+   },
+   "two_phase": {
+    "status": "optimal",
+    "objective": 2.6666666666666665,
+    "point": [
+     1.3333333333333333,
+     1.3333333333333333
+    ]
+   },
+   "unbounded": {
+    "status": "unbounded"
+   }
+  }
+ },
+ "models/simplex_method/street_food_trucks.py": {
+  "source": "Book/pdf, Example 6.1, Sections 6.1 and 6.5",
+  "kind": "published",
+  "expected": {
+   "objective": 38,
+   "trucks": [
+    4,
+    6
+   ],
+   "coefficient_4": 47,
+   "trucks_coefficient_4": [
+    8,
+    3
+   ],
+   "coefficient_15/4": 45
+  }
+ },
+ "models/stochastic_programming/modified_knapsack.py": {
+  "source": "Codes/Two-stage stochastic programming/Modified 0-1 KP/main.py",
+  "kind": "executed",
+  "note": "first_stage_1238 is a variation suggested in the text; its reference is an enumeration.",
+  "expected": {
+   "objective": 51.0,
+   "wait_and_see": [
+    55.0,
+    55.0,
+    55.0,
+    56.0,
+    60.0,
+    60.0
+   ],
+   "evpi": 5.833333333333336,
+   "first_stage_1238": 58.666666666666664
+  }
+ },
+ "models/stochastic_programming/procurement.py": {
+  "source": "Codes/Two-stage stochastic programming/Procurement 0f Resources/main.ipynb",
+  "kind": "executed",
+  "note": "Purchases, wait-and-see values, VSS and EVPI are printed in Example 14.1. Equations (14.31)-(14.32) of the book print a coefficient of 2 instead of 4 for product A in resource R3.",
+  "expected": {
+   "objective": 467.5,
+   "deterministic": 550.0,
+   "profit_with_deterministic_plan": {
+    "s1": 550.0,
+    "s2": 355.0,
+    "s3": 217.5
+   },
+   "purchases": {
+    "R1": 110,
+    "R2": 113.33333333333333,
+    "R3": 166.66666666666666
+   },
+   "deterministic_purchases": {
+    "R1": 125,
+    "R2": 118,
+    "R3": 184
+   },
+   "wait_and_see": {
+    "s1": 650,
+    "s2": 460,
+    "s3": 410
+   },
+   "vss": 28.75,
+   "evpi": 82.5
+  }
+ }
+}

@@ -1,0 +1,25 @@
+[project]
+name = "from-theory-to-application-gamspy"
+version = "0.1.0"
+description = "GAMSPy translations of the models in From theORy to application (TU Delft OPEN)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+dependencies = ["gamspy>=1.31"]
+
+[dependency-groups]
+dev = ["pytest", "pytest-xdist", "ruff"]
+oracle = ["gurobipy", "highspy", "networkx", "numpy", "openpyxl", "pandas", "pyomo", "scipy"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "NPY"]
+ignore = ["B905"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

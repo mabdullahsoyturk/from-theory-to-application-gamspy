@@ -1,0 +1,146 @@
+[
+ [
+  "A",
+  "B",
+  "Innocuous bridge over water",
+  3.0
+ ],
+ [
+  "A",
+  "C",
+  "Cat warrior",
+  8.0
+ ],
+ [
+  "A",
+  "D",
+  "Angry ogre",
+  12.0
+ ],
+ [
+  "B",
+  "E",
+  "Stereotypical witch",
+  10.0
+ ],
+ [
+  "B",
+  "F",
+  "Spooky ghost",
+  9.0
+ ],
+ [
+  "C",
+  "D",
+  "Friendly wizard",
+  1.0
+ ],
+ [
+  "C",
+  "F",
+  "Dangerous bridge",
+  5.0
+ ],
+ [
+  "D",
+  "F",
+  "Stroll in the woods",
+  3.0
+ ],
+ [
+  "D",
+  "I",
+  "Infested swamp",
+  15.0
+ ],
+ [
+  "D",
+  "J",
+  "Regular bridge",
+  2.0
+ ],
+ [
+  "E",
+  "F",
+  "Friend of the angry ogre",
+  12.0
+ ],
+ [
+  "E",
+  "G",
+  "Bulky knight",
+  9.0
+ ],
+ [
+  "E",
+  "H",
+  "Calm forest",
+  4.0
+ ],
+ [
+  "E",
+  "K",
+  "Three-headed dragon",
+  11.0
+ ],
+ [
+  "F",
+  "H",
+  "Tiny dragon",
+  6.0
+ ],
+ [
+  "F",
+  "I",
+  "Merlin-type wizard",
+  1.0
+ ],
+ [
+  "G",
+  "K",
+  "Mysterious cave",
+  7.0
+ ],
+ [
+  "H",
+  "K",
+  "Dark archeress",
+  8.0
+ ],
+ [
+  "H",
+  "M",
+  "Chained ghost",
+  13.0
+ ],
+ [
+  "I",
+  "H",
+  "Path in the woods",
+  4.0
+ ],
+ [
+  "I",
+  "L",
+  "You shall not pass-type of wizard",
+  10.0
+ ],
+ [
+  "J",
+  "L",
+  "Cozy tavern",
+  5.0
+ ],
+ [
+  "K",
+  "M",
+  "Pink unicorn",
+  3.0
+ ],
+ [
+  "L",
+  "M",
+  "Tired ogre",
+  6.0
+ ]
+]
